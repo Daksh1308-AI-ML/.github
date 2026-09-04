@@ -16,6 +16,7 @@ Projects focused on artificial intelligence, machine learning, deep learning, LL
 | [Geo-tagged-pothole-reporting](https://github.com/Daksh1308-AI-ML/Geo-tagged-pothole-reporting) | YOLO11-based pothole detection system |
 | [Gesture-Recognition](https://github.com/Daksh1308-AI-ML/Gesture-Recognition) | Real-time hand gesture recognition with MediaPipe + OpenCV |
 | [LiteLLM](https://github.com/Daksh1308-AI-ML/LiteLLM) | Layer-streaming LLM inference engine for low-VRAM GPUs |
+| [PitMind](https://github.com/Daksh1308-AI-ML/PitMind) | AI Driver Coach — real-time race engineer for ACC + F1 telemetry; detects corner mistakes, estimates time loss, and coaches (track-agnostic, LLM-free decisions) |
 | [polymind](https://github.com/Daksh1308-AI-ML/polymind) | Multi-provider AI query tool comparing OpenAI, Gemini, Grok, Perplexity |
 | [RAG-Based-AI-Teaching-Assistant](https://github.com/Daksh1308-AI-ML/RAG-Based-AI-Teaching-Assistant) | RAG-based assistant for educational video Q&A |
 | [WardrobeX](https://github.com/Daksh1308-AI-ML/WardrobeX) | AI wardrobe stylist with 3D viz, virtual try-on, and AI chat |
